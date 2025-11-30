@@ -1,0 +1,11 @@
+id = "bolt"
+name = "Bolt"
+version = "0.0.1"
+schema_version = 1
+authors = ["taffyko"]
+description = "Bolt grammar support for Zed"
+repository = "https://github.com/taffyko/zed-bolt"
+
+[grammars.bolt]
+repository = "https://github.com/taffyko/tree-sitter-bolt"
+rev = "main"
