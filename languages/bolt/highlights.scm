@@ -5,9 +5,10 @@
 ;; literals
 (number_literal)  @number
 (string_literal)  @string
+(escape_sequence) @string.escape
 (boolean_literal) @boolean
 (null_literal)    @constant.builtin
-(this)            @variable.builtin
+(this)            @variable.special
 
 ;; identifiers
 (identifier) @variable
@@ -21,6 +22,7 @@
 (line_comment)  @comment
 (block_comment) @comment
 
-;; blocks / arrays
+;; brackets
 (block "{" @punctuation.bracket "}" @punctuation.bracket)
 (array_literal "[" @punctuation.bracket "]" @punctuation.bracket)
+(parenthesized_expression "(" @punctuation.bracket ")" @punctuation.bracket)
